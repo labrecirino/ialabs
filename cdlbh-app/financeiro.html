@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financeiro - CDL/BH</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .invoice-card {
+            border: 1px solid #eee;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+        .invoice-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .invoice-header h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+        .status {
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+        .status.vencida { background-color: var(--vermelho-erro); color: white; }
+        .status.a-vencer { background-color: var(--amarelo-destaque); color: var(--cinza-escuro); }
+        .status.paga { background-color: var(--verde-sucesso); color: white; }
+        .payment-options {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .payment-options .btn {
+            flex: 1;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <a href="dashboard.html" class="back-button">&larr;</a>
+            <img src="assets/logo.svg" alt="Logo CDL/BH" class="logo">
+        </header>
+
+        <main class="main-content">
+            <h1>Gestão Financeira</h1>
+
+            <div class="invoice-card">
+                <div class="invoice-header">
+                    <h3>Fatura Outubro/2025</h3>
+                    <span class="status a-vencer">A Vencer</span>
+                </div>
+                <p><strong>Valor:</strong> R$ 150,00<br><strong>Vencimento:</strong> 10/10/2025</p>
+                <div class="payment-options">
+                    <a href="#" class="btn btn-outline" style="font-size:14px"><i class="fas fa-barcode"></i> Boleto</a>
+                    <a href="#" class="btn btn-outline" style="font-size:14px"><i class="fab fa-pix"></i> PIX</a>
+                </div>
+            </div>
+
+            <div class="invoice-card">
+                <div class="invoice-header">
+                    <h3>Fatura Setembro/2025</h3>
+                     <span class="status vencida">Vencida</span>
+                </div>
+                <p><strong>Valor:</strong> R$ 145,00<br><strong>Vencimento:</strong> 10/09/2025</p>
+                <a href="#" class="btn btn-primary">Negociar Débitos</a>
+            </div>
+
+            <div class="invoice-card">
+                <div class="invoice-header">
+                    <h3>Fatura Agosto/2025</h3>
+                     <span class="status paga">Paga</span>
+                </div>
+                <p><strong>Valor:</strong> R$ 145,00<br><strong>Pagamento:</strong> 08/08/2025</p>
+            </div>
+
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="dashboard.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Início</span>
+            </a>
+            <a href="minhas-solucoes.html" class="nav-item">
+                <i class="fas fa-briefcase"></i>
+                <span>Soluções</span>
+            </a>
+            <a href="financeiro.html" class="nav-item active">
+                <i class="fas fa-wallet"></i>
+                <span>Financeiro</span>
+            </a>
+            <a href="jovem-comunidade.html" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>CDL Jovem</span>
+            </a>
+        </nav>
+    </div>
+</body>
+</html>

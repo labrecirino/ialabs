@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CDL/BH</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .dashboard-widget {
+            background: var(--cinza-claro);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .dashboard-widget.primary {
+            background: var(--azul-primario);
+            color: var(--branco);
+        }
+        .dashboard-widget h2 {
+            margin: 0 0 10px 0;
+            font-size: 16px;
+            font-weight: 500;
+            color: inherit;
+        }
+        .dashboard-widget .amount {
+            font-size: 32px;
+            font-weight: 700;
+            color: inherit;
+        }
+        .shortcut-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            text-align: center;
+        }
+        .shortcut-item {
+            background: var(--cinza-claro);
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--cinza-escuro);
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .shortcut-item i {
+            font-size: 28px;
+            color: var(--azul-primario);
+            display: block;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header" style="justify-content: space-between;">
+             <div style="width: 24px;"></div> <!-- spacer -->
+            <img src="assets/logo.svg" alt="Logo CDL/BH" class="logo">
+            <a href="perfil.html" style="color: white;"><i class="fas fa-user-circle fa-lg"></i></a>
+        </header>
+
+        <main class="main-content">
+            <div class="dashboard-widget primary">
+                <h2>Economia (SAVE)</h2>
+                <p class="amount">R$ 482,50</p>
+                <p style="margin:0; opacity: 0.8;">Valor economizado este mês usando soluções CDL/BH</p>
+            </div>
+
+            <div class="card">
+                <h2>Atalhos</h2>
+                <div class="shortcut-grid">
+                    <a href="financeiro.html" class="shortcut-item">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        <span>Faturas</span>
+                    </a>
+                    <a href="minhas-solucoes.html" class="shortcut-item">
+                        <i class="fas fa-search-dollar"></i>
+                        <span>Consultar</span>
+                    </a>
+                    <a href="#" class="shortcut-item">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Contratar</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Notificações</h2>
+                <p>Sua fatura com vencimento em 10/10/2025 está disponível.</p>
+                <a href="financeiro.html" class="link">Ver Faturas &rarr;</a>
+            </div>
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="dashboard.html" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Início</span>
+            </a>
+            <a href="minhas-solucoes.html" class="nav-item">
+                <i class="fas fa-briefcase"></i>
+                <span>Soluções</span>
+            </a>
+            <a href="financeiro.html" class="nav-item">
+                <i class="fas fa-wallet"></i>
+                <span>Financeiro</span>
+            </a>
+            <a href="jovem-comunidade.html" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>CDL Jovem</span>
+            </a>
+        </nav>
+    </div>
+</body>
+</html>

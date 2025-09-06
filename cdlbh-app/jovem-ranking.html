@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking - CDL Jovem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .rank-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .rank-position {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--azul-primario);
+            width: 40px;
+            text-align: center;
+        }
+        .rank-info {
+            flex: 1;
+            margin-left: 15px;
+        }
+        .rank-info h3 { margin: 0; font-size: 16px; color: var(--cinza-escuro); }
+        .rank-info p { margin: 0; font-size: 14px; color: #777; }
+        .rank-score {
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .rank-item.highlight {
+            background-color: var(--cinza-claro);
+            border-left: 4px solid var(--amarelo-destaque);
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <a href="jovem-comunidade.html" class="back-button">&larr;</a>
+            <h1 style="color: white; font-size: 18px; margin: 0;">Ranking</h1>
+        </header>
+
+        <main class="main-content" style="padding: 0;">
+            <div class="rank-item">
+                <div class="rank-position">1º</div>
+                <div class="rank-info"><h3>Mariana Lima</h3></div>
+                <div class="rank-score">2.100 pts</div>
+            </div>
+            <div class="rank-item">
+                <div class="rank-position">2º</div>
+                <div class="rank-info"><h3>Felipe Alves</h3></div>
+                <div class="rank-score">1.950 pts</div>
+            </div>
+            <div class="rank-item">
+                <div class="rank-position">3º</div>
+                <div class="rank-info"><h3>Juliana Souza</h3></div>
+                <div class="rank-score">1.600 pts</div>
+            </div>
+            <div class="rank-item">
+                <div class="rank-position">4º</div>
+                <div class="rank-info"><h3>Ricardo Martins</h3></div>
+                <div class="rank-score">1.400 pts</div>
+            </div>
+            <div class="rank-item highlight">
+                <div class="rank-position">5º</div>
+                <div class="rank-info"><h3>Você</h3></div>
+                <div class="rank-score">1.250 pts</div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

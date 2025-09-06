@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membros - CDL Jovem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .member-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        .member-item:last-child {
+            border-bottom: none;
+        }
+        .member-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+            background-color: #eee;
+        }
+        .member-info h3 {
+            margin: 0;
+            font-size: 16px;
+            color: var(--cinza-escuro);
+        }
+        .member-info p {
+            margin: 0;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <a href="jovem-comunidade.html" class="back-button">&larr;</a>
+            <h1 style="color: white; font-size: 18px; margin: 0;">Membros</h1>
+        </header>
+
+        <main class="main-content" style="padding: 0;">
+            <div class="form-group" style="padding: 20px 20px 0 20px;">
+                <input type="search" placeholder="Buscar membro ou empresa...">
+            </div>
+
+            <div class="member-item">
+                <img src="https://i.pravatar.cc/100?u=1" alt="Avatar" class="member-avatar">
+                <div class="member-info">
+                    <h3>Ana Clara</h3>
+                    <p>ACME Tech</p>
+                </div>
+            </div>
+            <div class="member-item">
+                <img src="https://i.pravatar.cc/100?u=2" alt="Avatar" class="member-avatar">
+                <div class="member-info">
+                    <h3>Bruno Costa</h3>
+                    <p>Inova Soluções</p>
+                </div>
+            </div>
+            <div class="member-item">
+                <img src="https://i.pravatar.cc/100?u=3" alt="Avatar" class="member-avatar">
+                <div class="member-info">
+                    <h3>Carlos Eduardo</h3>
+                    <p>Varejo Total</p>
+                </div>
+            </div>
+             <div class="member-item">
+                <img src="https://i.pravatar.cc/100?u=4" alt="Avatar" class="member-avatar">
+                <div class="member-info">
+                    <h3>Daniela Fernandes</h3>
+                    <p>Consultoria DF</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+</body>
+</html>
